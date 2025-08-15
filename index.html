@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- chapter 21 to 25   -->
+      <!-- Q no 1  -->
+       <script>
+var firstName = prompt("Enter your first name:");
+
+var lastName = prompt("Enter your last name:");
+
+var fullName = firstName + " " + lastName;
+
+alert("Hello, " + fullName + "! Welcome.");
+      </script> 
+      <!-- Q no 2  -->
+    <script>
+var phoneModel = prompt("Enter your favorite mobile phone model:");
+
+document.write("My favorite phone is: " + phoneModel + "<br>");
+document.write("Length of string: " + phoneModel.length);
+    </script>
+
+    <!-- Q no 3  -->
+     <script>
+var word = "Pakistani";
+
+var index = word.indexOf("n");
+
+document.write("String: " + word + "<br>");
+document.write("Index of 'n': " + index);
+     </script>
+
+     <!-- Q no 4  -->
+      <script>
+var text = "Hello World";
+
+var lastIndex = text.lastIndexOf("l");
+
+document.write("String: " + text + "<br>");
+document.write("Last index of 'l': " + lastIndex);
+      </script>
+
+      <!-- Q no 5  -->
+       <script>
+var word = "Pakistani";
+
+var charAtIndex3 = word.charAt(3);
+
+document.write("String: " + word + "<br>");
+document.write("Character at index 3: " + charAtIndex3);
+       </script>
+
+       <!-- Q no 6  -->
+        <script>
+var firstName = prompt("Enter your first name:");
+
+var lastName = prompt("Enter your last name:");
+
+var fullName = firstName.concat(" ", lastName);
+
+alert("Hello, " + fullName + "! Welcome.");
+        </script>
+
+        <!-- Q no 7  -->
+         <script>
+var city = "Hyderabad";
+
+var newCity = city.replace("Hyder", "Islam");
+
+document.write("City: " + city + "<br>");
+document.write("After replacement: " + newCity);
+         </script>
+
+         <!-- Q no 8  -->
+          <script>
+var message = "Ali and Sami are best friends. They play cricket and football together.";
+var newMessage = message.replace(/and/g, "&");
+
+document.write("Original message: " + message + "<br>");
+document.write("After replacement: " + newMessage);
+          </script>
+
+          <!-- Q no 9  -->
+    <script>
+var strValue = "472";
+
+var numValue = Number(strValue);
+
+document.write("Value: " + strValue + "<br>");
+document.write("Type: " + typeof strValue + "<br>");
+document.write("Value: " + numValue + "<br>");
+document.write("Type: " + typeof numValue);
+    </script>
+
+    <!-- Q no 10  -->
+     <script>
+var userInput = prompt("Enter any word:");
+
+var upperCaseInput = userInput.toUpperCase();
+
+document.write("User input: " + userInput + "<br>");
+document.write("Upper case: " + upperCaseInput);
+     </script>
+
+     <!-- Q no 11   -->
+      <script>
+let userInput1 = prompt("Enter a word:");
+
+let titleCase = userInput1.charAt(0).toUpperCase() + userInput1.slice(1).toLowerCase();
+
+document.write("User input1: " + userInput1 + "<br>");
+document.write("Title case: " + titleCase);
+      </script>
+
+      <!-- Q no 12  -->
+       <script>
+var num = 35.36;
+var numStr = num.toString();
+
+var result = numStr.replace(".", "");
+
+document.write("Number: " + num + "<br>");
+document.write("Result: " + result);
+       </script>
+
+       <!-- Q no 13  -->
+        <script>
+var username = prompt("Enter your username:");
+
+for (var i = 0; i < username.length; i++) {
+    var charCode = username.charCodeAt(i);
+
+    if (charCode === 33 || charCode === 44 || charCode === 46 || charCode === 64) {
+        alert("Please enter a valid username");
+        break;
+    }
+}
+        </script>
+
+  <!-- Q no 15  -->
+   <script>
+function isValidPassword(password) {
+ 
+    if (password.length < 6) {
+        return false;
+    }
+
+    var firstCharCode = password.charCodeAt(0);
+    if (firstCharCode >= 48 && firstCharCode <= 57) { 
+        return false;
+    }
+
+    var hasLetter = false;
+    var hasNumber = false;
+
+    for (var i = 0; i < password.length; i++) {
+        var code = password.charCodeAt(i);
+
+        if ((code >= 65 && code <= 90) || (code >= 97 && code <= 122)) {
+            hasLetter = true;
+        }
+
+        if (code >= 48 && code <= 57) {
+            hasNumber = true;
+        }
+    }
+    return hasLetter && hasNumber;
+}
+
+var password;
+do {
+    password = prompt("Enter your password:");
+    if (!isValidPassword(password)) {
+        alert("Invalid password!\nYour password must:\n- Be at least 6 characters long\n- Contain both letters and numbers\n- Not start with a number");
+    }
+} while (!isValidPassword(password));
+
+document.write("Your password is valid: " + password);
+   </script>
+
+   <!-- Q no 16  -->
+    <script>
+var university = "University Of Karachi";
+
+var arr = university.split("");
+
+for (var i = 0; i < arr.length; i++) {
+    document.write(arr[i] + "<br>");
+}
+    </script>
+
+    <!-- Q no 17  --> 
+     <script>
+var userInput = prompt("Enter a word:");
+
+var lastChar = userInput.charAt(userInput.length - 1);
+
+document.write("User input: " + userInput + "<br>");
+document.write("Last character of input: " + lastChar);
+     </script>
+
+     <!-- Q no 18  --> 
+      <script>
+var text = "the quick brown fox jumps over the lazy dog";
+
+var words = text.toLowerCase().split(" ");
+
+var count = 0;
+
+for (var i = 0; i < words.length; i++) {
+    if (words[i] === "the") {
+        count++;
+    }
+}
+document.write("Text: " + text + "<br>");
+document.write("There are " + count + " occurrence(s) of the word 'the'.");
+      </script>
+
+
+      <!-- CHAPTER 26 TO 30  -->
+
+      <!-- Q no 1  -->
+       <script>
+var number = +prompt("Enter a positive integer:");
+document.write("Number: " + number + "<br>");
+
+document.write("Round off value: " + Math.round(number) + "<br>");
+
+document.write("Floor value: " + Math.floor(number) + "<br>");
+
+document.write("Ceil value: " + Math.ceil(number) + "<br>");
+       </script>
+
+        <!-- Q no 2  -->
+           <script>
+var number = +prompt("Enter a negative integer:");
+document.write("Number: " + number + "<br>");
+document.write("Round off value: " + Math.round(number) + "<br>");
+
+document.write("Floor value: " + Math.floor(number) + "<br>");
+
+document.write("Ceil value: " + Math.ceil(number) + "<br>");
+           </script>
+ <!-- Q no 3 -->
+<script>
+var number = +prompt("Enter a number:");
+
+var absoluteValue = Math.abs(number);
+
+document.write("Absolute value of " + number + " is " + absoluteValue);
+</script>
+ <!-- Q no 4  -->
+<script>
+var dice1 = Math.floor(Math.random() * 6) + 1;
+
+var dice2 = Math.floor(Math.random() * 6) + 1;
+
+document.write("Random dice value: " + dice1 + "<br>");
+document.write("Random dice value: " + dice2);
+</script>
+   
+ <!-- Q no 5  -->
+<script>
+var toss = Math.floor(Math.random() * 2) + 1;
+
+if (toss === 1) {
+    document.write(toss + " Random coin value: Tails");
+} else {
+    document.write(toss + " Random coin value: Heads");
+}
+</script>
+
+ <!-- Q no 6  -->
+<script>
+var randomNumber = Math.floor(Math.random() * 100) + 1;
+
+document.write("Random number between 1 and 100: " + randomNumber);
+</script>
+
+ <!-- Q no 7  -->
+<script>
+var userInput = prompt("Enter your weight in kilograms:");
+
+var weight = parseFloat(userInput);
+
+document.write("The weight of user is " + weight + " kilograms");
+</script>
+
+ <!-- Q no 8  -->
+<script>
+var secretNumber = Math.floor(Math.random() * 10) + 1;
+
+var userGuess = +prompt("Guess the secret number (between 1 and 10):");
+
+if (userGuess === secretNumber) {
+    document.write("Congratulations! You guessed the secret number: " + secretNumber);
+} else {
+    document.write("Sorry! The secret number was " + secretNumber);
+}
+</script>
+
+</body>
+</html>
